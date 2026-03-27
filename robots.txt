@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin-console/
+Disallow: /backup/
+Disallow: /internal/
+Disallow: /flag{r0b0ts_4r3_w4tch1ng}/
+Disallow: /staging/
+Disallow: /api/v1/private/
+
+Sitemap: https://corptech.netlify.app/sitemap.xml
